@@ -35,7 +35,8 @@ DMTheDoc/
 ├── index.html
 ├── style.css
 ├── script.js
-├── images/
+├── favicon.png
+├── IMAGES/
 └── README.md
 ```
 
